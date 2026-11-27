@@ -1,0 +1,2 @@
+# Realtek-8811CU-Wireless-LAN-802.11ac-USB-NIC-Drivers-USB-VID_0BDA-PID_C811-REV_0200
+Realtek 8811CU Wireless LAN 802.11ac USB NIC Drivers USB\VID_0BDA&amp;PID_C811&amp;REV_0200
